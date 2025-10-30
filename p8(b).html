@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My College</title>
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    /* Smooth scrolling */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      line-height: 1.7;
+    }
+
+    /* Navbar */
+    .navbar {
+      transition: background 0.3s ease-in-out;
+    }
+    .navbar-brand {
+      font-size: 1.5rem;
+      letter-spacing: 1px;
+    }
+    .nav-link {
+      margin: 0 8px;
+      position: relative;
+    }
+    .nav-link::after {
+      content: "";
+      display: block;
+      height: 2px;
+      width: 0;
+      background: #fff;
+      transition: width 0.3s;
+      margin: auto;
+    }
+    .nav-link:hover::after {
+      width: 60%;
+    }
+
+    /* Headings */
+    h2 {
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    /* Section styles */
+    section {
+      padding-top: 60px;
+      padding-bottom: 60px;
+    }
+    section.bg-light {
+      border-top: 1px solid #eee;
+    }
+
+    /* Images */
+    img {
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+    img:hover {
+      transform: scale(1.07);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    }
+
+    /* Buttons */
+    .btn {
+      border-radius: 30px;
+      transition: all 0.3s ease-in-out;
+    }
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+    }
+
+    /* Courses & Recruiters */
+    .card-box {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      padding: 25px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card-box:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    /* Footer */
+    footer {
+      font-size: 0.95rem;
+      letter-spacing: 0.5px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">My College</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav text-uppercase fw-semibold">
+          <li class="nav-item"><a class="nav-link" href="#vision">Vision</a></li>
+          <li class="nav-item"><a class="nav-link" href="#mission">Mission</a></li>
+          <li class="nav-item"><a class="nav-link" href="#psos">PSOs</a></li>
+          <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#recruiters">Recruiters</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Vision -->
+  <section id="vision" class="text-center bg-light">
+    <div class="container">
+      <h2 class="fw-bold mb-3">Vision</h2>
+      <p class="lead">To impart quality technical education through research, innovation and teamwork to create professionally superior and ethically strong manpower.</p>
+    </div>
+  </section>
+
+  <!-- Mission -->
+  <section id="mission">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-4">Mission</h2>
+      <ul class="list-unstyled fs-5 text-center">
+        <li class="mb-2">• Provide ICT enabled teaching and learning environment.</li>
+        <li class="mb-2">• Enable students to become digital age literates and professionals.</li>
+        <li class="mb-2">• Provide knowledge and skills to succeed as engineers and entrepreneurs.</li>
+        <li>• Prepare graduates for lifelong learning and ethical challenges.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PSOs -->
+  <section id="psos" class="bg-light">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-4">Program Specific Outcomes (PSOs)</h2>
+      <ul class="list-unstyled fs-5">
+        <li class="mb-3"><strong>PSO1:</strong> Demonstrate skills and competence in the analysis, design and development of computer-based systems addressing industrial and social issues.</li>
+        <li><strong>PSO2:</strong> Tackle future technological challenges in areas like security, AR, IoT, etc.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Courses -->
+  <section id="courses" class="text-center">
+    <div class="container">
+      <h2 class="fw-bold mb-4">Courses Offered</h2>
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-3 col-6">
+          <div class="card-box">B.Tech - CSE</div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="card-box">B.Tech - AI/ML</div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="card-box">M.Tech - Cyber Security</div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="card-box">PhD - Computer Engineering</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="bg-light">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-4">Image Gallery of Events</h2>
+      <div class="row text-center">
+        <div class="col-md-6 col-12 mb-4">
+          <h5 class="mb-2">MU-Fest</h5>
+          <img src="Screenshot 2025-09-08 102208.png" class="img-fluid rounded shadow">
+        </div>
+        <div class="col-md-6 col-12 mb-4">
+          <h5 class="mb-2">Republic-Day</h5>
+          <img src="Screenshot 2025-09-08 102250.png" class="img-fluid rounded shadow">
+        </div>
+        <div class="col-md-6 col-12 mb-4">
+          <h5 class="mb-2">Navratri</h5>
+          <img src="Screenshot 2025-09-08 102312.png" class="img-fluid rounded shadow">
+        </div>
+        <div class="col-md-6 col-12 mb-4">
+          <h5 class="mb-2">Kite-Festival</h5>
+          <img src="Screenshot 2025-09-08 102326.png" class="img-fluid rounded shadow">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recruiters -->
+<section id="recruiters" class="text-center">
+  <div class="container">
+    <h2 class="fw-bold mb-4">Top Recruiters</h2>
+    <div class="row g-4 align-items-center justify-content-center">
+
+     
+
+      <div class="col-md-3 col-6">
+        <div class="card-box p-3">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" 
+               alt="Amazon" class="img-fluid mb-2" style="height:50px;">
+          <p class="fw-semibold">Amazon</p>
+        </div>
+      </div>
+
+      <div class="col-md-3 col-6">
+        <div class="card-box p-3">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" 
+               alt="Google" class="img-fluid mb-2" style="height:50px;">
+          <p class="fw-semibold">Google</p>
+        </div>
+      </div>
+
+      <div class="col-md-3 col-6">
+        <div class="card-box p-3">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg" 
+               alt="Microsoft" class="img-fluid mb-2" style="height:50px;">
+          <p class="fw-semibold">Microsoft</p>
+        </div>
+      </div>
+
+      <div class="col-md-3 col-6">
+        <div class="card-box p-3">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg" 
+               alt="IBM" class="img-fluid mb-2" style="height:50px;">
+          <p class="fw-semibold">IBM</p>
+        </div>
+      </div>
+
+     
+
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3 shadow-lg">
+    © 2025 My College. All rights reserved.
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
